@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Amatic_SC, Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import DesktopCornerCats from "@/components/DesktopCornerCats";
 import "./globals.css";
 
@@ -61,6 +62,7 @@ export default function RootLayout({
       <body className="noise-overlay min-h-full overflow-x-hidden">
         {children}
         <DesktopCornerCats />
+        <Analytics />
       </body>
     </html>
   );
