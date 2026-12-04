@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     apple: [{ url: "/images/brand/logoCut.png", type: "image/png" }],
   },
   description:
-    "Unseen Cat Studio is a three-person indie game development studio from Italy, crafting atmospheric horror games and unforgettable experiences. Wishlist Bedtime Nightmare on Steam.",
+    "Unseen Cat Studio is a three-person indie game development studio from Italy, crafting atmospheric horror games and unforgettable experiences. Bedtime Nightmare is available now on Steam.",
   keywords: [
     "indie games",
     "horror games",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Unseen Cat Studio | Indie Game Studio from Italy",
     description:
-      "Crafting nightmares you can't look away from. Wishlist Bedtime Nightmare on Steam.",
+      "Crafting nightmares you can't look away from. Bedtime Nightmare is available now on Steam.",
     type: "website",
   },
   twitter: {

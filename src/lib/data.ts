@@ -46,7 +46,7 @@ export const mainGame: MainGame = {
     "Bedtime Nightmare is a first-person horror game where light is your only protection. Complete simple tasks while surviving in the dark, every action drains your safety. When the lights go out, something starts moving in the darkness.",
   steamUrl: "https://store.steampowered.com/app/3979840/Bedtime_Nightmare/",
   steamWidgetId: "3979840",
-  ctaText: "Wishlist on Steam",
+  ctaText: "Play on Steam",
   mediaFolder: "media/BedtimeNightmare",
   thumbnailImage: {
     src: "/media/placeholders/current-media.svg",
@@ -113,10 +113,10 @@ export const projects: Project[] = [
         alt: "Player objective UI with dark room background",
       },
     ],
-    date: "In development",
+    date: "June 2026",
     duration: ">1 year",
     engine: "Unreal Engine",
-    context: "First-person psychological horror — wishlist on Steam.",
+    context: "First-person psychological horror. Available now on Steam.",
     overview:
       "Bedtime Nightmare is a first-person horror game where light is your only protection. Complete simple tasks while surviving in the dark, every action drains your safety. Fear is grounded in childhood anxieties and compulsions: familiar spaces turn hostile when the lights go out, and something begins to move in the dark.",
     sections: [
@@ -136,8 +136,8 @@ export const projects: Project[] = [
           "Challenging, tense, replayable, and nostalgic. Each night asks you to balance routine with risk: finish what you must before battery runs out, and learn when to move, when to recarge, and when the dark is no longer empty.",
       },
     ],
-    playUrl: "https://store.steampowered.com/app/3979840/Bedtime_Nightmare/",
-    playLabel: "Wishlist on Steam",
+    playUrl: mainGame.steamUrl,
+    playLabel: mainGame.ctaText,
   },
   {
     id: "turbo-trash",

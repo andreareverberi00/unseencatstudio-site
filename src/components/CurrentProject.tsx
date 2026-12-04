@@ -20,10 +20,10 @@ export default function CurrentProject({
       <div className="relative mx-auto max-w-5xl px-6 md:px-10">
         <AnimateOnScroll>
           <p className="text-xs font-medium tracking-[0.3em] uppercase text-accent">
-            Now in Development
+            Available Now on Steam
           </p>
           <h2 className="mt-3 font-display text-2xl font-bold tracking-tight sm:text-3xl md:text-[55px]">
-            Our Current Game
+            Featured Game
           </h2>
         </AnimateOnScroll>
 
@@ -50,7 +50,7 @@ export default function CurrentProject({
                 className="pressable inline-flex items-center gap-2 rounded-xl bg-accent px-6 py-3 font-semibold text-white transition-all duration-300 hover:bg-accent-light hover:shadow-[0_0_30px_rgba(192,57,43,0.3)]"
               >
                 <SteamIcon />
-                View on Steam
+                {mainGame.ctaText}
               </a>
 
               <div className="mt-6 w-full overflow-hidden rounded-lg">
